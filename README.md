@@ -4,7 +4,7 @@
 - **해쉬값**이 같은 파일을 모두 검색해
 - 중복을 **제거**하는 프롬프트 기반 유틸리티 프로그램입니다.
 
-- 이 프로그램은 ([LinuxFileComparer](https://github.com/simjeehoon/LinuxFileComparer)) 의 베타 버전입니다.
+ > 이 프로그램은 ([LinuxFileComparer](https://github.com/simjeehoon/LinuxFileComparer)) 의 베타 버전입니다.
 
 ## 개발 언어 및 기술 스택
 - `C`언어
@@ -66,12 +66,12 @@ f 옵션을 이용하면 t 옵션과 같은 방식으로 동작하나, 휴지통
 ## 설계 노트
 ![클래스 다이어그램](https://github.com/simjeehoon/src_repository/blob/master/sha_hash_finder_beta/master/class_diagram.png?raw=true)
 
-위의 클래스 다이어그램은 이 프로그램이 어떻게 구현되었는지 나타냅니다.
-`struct _each_file`은 `struct e_node`의 데이터입니다.
-`struct e_node`는 개별 파일의 링크드리스트 노드입니다.
-`struct_identical_list`는 해쉬가 같은 개별 파일들의 그룹입니다. 이 그룹은 링크드리스트이며, `head`와 `tail`은 `struct e_node` 의 포인터입니다.
-`struct fs_node`는 `struct_identical_list`를 데이터로 갖는 링크드리스트 노드입니다.
-`DupList`는 `struct_identical_list`들을 데이터로 갖는 링크드리스트입니다. 즉, 해쉬가 같은 그룹끼리 `struct_identical_list`를 형성합니다.
+ > 위의 클래스 다이어그램은 이 프로그램이 어떻게 구현되었는지 나타냅니다.
+   - `struct _each_file`은 `struct e_node`의 데이터입니다.
+   - `struct e_node`는 개별 파일의 링크드리스트 노드입니다.
+   - `struct_identical_list`는 해쉬가 같은 개별 파일들의 그룹입니다. 이 그룹은 링크드리스트이며, `head`와 `tail`은 `struct e_node` 의 포인터입니다.
+   - `struct fs_node`는 `struct_identical_list`를 데이터로 갖는 링크드리스트 노드입니다.
+   - `DupList`는 `struct_identical_list`들을 데이터로 갖는 링크드리스트입니다. 즉, 해쉬가 같은 그룹끼리 `struct_identical_list`를 형성합니다.
 
 ---
 
